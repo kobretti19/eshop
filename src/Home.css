@@ -1,0 +1,35 @@
+.home {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding-bottom: 40px;
+}
+
+.home__image {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  margin-bottom: -150px;
+  z-index: -1;
+
+  /* Smooth fade */
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1), rgba(0, 0, 0, 0));
+}
+
+.home__row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 0 20px 30px;
+  z-index: 1;
+}
+
+@media (max-width: 768px) {
+  .home__row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .home__image {
+    margin-bottom: -80px;
+  }
+}

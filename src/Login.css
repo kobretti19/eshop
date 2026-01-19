@@ -1,0 +1,122 @@
+.login {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f6f8fb, #e9eef5);
+}
+
+.login__wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Logo */
+.login__logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 25px;
+}
+
+.login__logoImage {
+  color: #ff9f00;
+}
+
+.login__logoTitle {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* Card */
+.login__container {
+  background: white;
+  width: 360px;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Title */
+.login__container h1 {
+  margin-bottom: 20px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Form */
+.login__container form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login__container form h5 {
+  margin: 10px 0 5px;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+/* Inputs */
+.login__container form input {
+  height: 40px;
+  padding: 0 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.login__container form input:focus {
+  outline: none;
+  border-color: #ff9f00;
+  box-shadow: 0 0 0 2px rgba(255, 159, 0, 0.2);
+}
+
+/* Buttons */
+.login__signInButton {
+  margin-top: 20px;
+  height: 42px;
+  background: #ff9f00;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.login__signInButton:hover {
+  background: #f08f00;
+}
+
+.login__signInButton:active {
+  transform: scale(0.98);
+}
+
+/* Text */
+.login__container p {
+  margin: 15px 0;
+  font-size: 12px;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Register Button */
+.login__registerButton {
+  height: 42px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s, border 0.2s;
+}
+
+.login__registerButton:hover {
+  background: #f5f5f5;
+  border-color: #999;
+}
